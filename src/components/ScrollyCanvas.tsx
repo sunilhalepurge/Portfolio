@@ -67,6 +67,8 @@ export default function ScrollyCanvas({
       loadedImages.push(img);
     }
 
+    imagesRef.current = loadedImages;
+
     return () => {
       clearTimeout(failsafe);
       // Cleanup loads
